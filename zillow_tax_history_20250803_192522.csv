@@ -1,0 +1,2 @@
+status,errors
+error,"['Zpid cannot be blank.', 'Property Url cannot be blank.', 'Address cannot be blank.']"

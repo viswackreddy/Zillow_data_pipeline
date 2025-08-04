@@ -1,0 +1,2 @@
+status,errors_0,errors_1,errors_2
+error,"Either ""lat"" and ""long"" or ""address"" is required.","Either ""lat"" and ""long"" or ""address"" is required.","Either ""lat"" and ""long"" or ""address"" is required."
